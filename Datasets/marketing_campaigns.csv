@@ -1,0 +1,13 @@
+﻿Campaign_ID,Campaign_Name,Campaign_Type,Campaign_Objective,Campaign_Start_Date,Campaign_End_Date,Campaign_Budget,Target_Segment,Campaign_Channel,Campaign_Status
+7001,New User Onboarding,Retention,Improve onboarding,2024-01-01,2024-01-21,69480.00,Enterprise,In-app,Completed
+7002,First Renewal Reminder,Renewal,Encourage renewal,2024-03-16,2024-04-05,42607.00,At-Risk,Email + In-app,Completed
+7003,Usage Re-engagement,Retention,Reactivate inactive users,2024-05-30,2024-06-19,50638.00,Enterprise,In-app,Completed
+7004,Annual Plan Offer,Upsell,Promote annual billing,2024-08-13,2024-09-02,73685.00,Individual,Email + In-app,Completed
+7005,Win-back Campaign,Win-back,Recover cancelled customers,2024-10-27,2024-11-16,22696.00,Enterprise,Email + In-app,Completed
+7006,Feature Education,Engagement,Increase feature adoption,2025-01-10,2025-01-30,30169.00,All,Email + In-app,Completed
+7007,Payment Recovery,Payment Recovery,Recover failed payments,2025-03-26,2025-04-15,19457.00,All,In-app,Completed
+7008,Customer Appreciation,Loyalty,Reward loyal customers,2025-06-09,2025-06-29,19401.00,At-Risk,Email,Completed
+7009,Pro Plan Upgrade,Upsell,Encourage plan upgrade,2025-08-23,2025-09-12,44811.00,All,Email,Completed
+7010,Trial Conversion,Trial Conversion,Convert trial users,2025-11-06,2025-11-26,23174.00,Startup,Email,Completed
+7011,At-Risk Customer Outreach,Retention,Prevent cancellation,2026-01-20,2026-02-09,71548.00,At-Risk,Email,Completed
+7012,Renewal Loyalty Offer,Renewal,Improve renewal rate,2026-04-05,2026-04-25,23785.00,Enterprise,Email,Completed
