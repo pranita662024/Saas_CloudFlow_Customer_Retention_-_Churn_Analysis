@@ -380,7 +380,8 @@ Analyzes revenue generation and payment performance.
 - Revenue contribution by subscription plan.
 - Revenue by customer segment.
 
-![Revenue and Payments Dashboard](Images/Revenue_Payments.png)
+<img width="884" height="494" alt="image" src="https://github.com/user-attachments/assets/7394ba2c-2e70-4105-a352-4d2a637a8e7c" />
+
 
 ### Page 4 – Customer & Support Insights
 
@@ -397,7 +398,8 @@ Focuses on customer composition, satisfaction and support operations.
 - Ticket resolution performance.
 - Support workload and customer engagement analysis.
 
-![Customer and Support Insights Dashboard](Images/Customer_Support.png)
+<img width="880" height="495" alt="image" src="https://github.com/user-attachments/assets/9d73d571-da83-4390-9789-7c97d74226b7" />
+
 
 ## 13. Key Performance Indicators
 
