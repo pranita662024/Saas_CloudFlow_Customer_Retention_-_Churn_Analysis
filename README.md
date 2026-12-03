@@ -362,7 +362,7 @@ Focuses on customer retention and subscription cancellation patterns.
 - Churn rate by customer segment.
 - Churn rate by plan and billing cycle.
 
-![Churn and Retention Dashboard](Images/Churn_Retention.png)
+<img width="883" height="494" alt="image" src="https://github.com/user-attachments/assets/f9230e13-a3a5-4b9a-8af6-049b1f87e465" />
 
 ### Page 3 – Revenue & Payments
 
