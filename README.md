@@ -2,6 +2,11 @@
 
 An end-to-end data analytics project focused on understanding customer churn, subscription retention, revenue performance, customer segmentation, payment behaviour and support operations for a fictional SaaS company named **CloudFlow**.
 
+**Project Type:** End-to-End Data Analytics / Business Intelligence  
+**Business Domain:** SaaS / Subscription-Based Business  
+**Tools:** SQL Server | Python | Power BI | DAX  
+**Dataset:** Synthetic / Simulated
+
 ---
 
 ## Table of Contents
@@ -10,20 +15,21 @@ An end-to-end data analytics project focused on understanding customer churn, su
 2. [Business Background](#2-business-background)
 3. [Business Problem](#3-business-problem)
 4. [Project Objectives](#4-project-objectives)
-5. [Key Business Questions](#5-key-business-questions)
-6. [Tools & Technologies](#6-tools--technologies)
-7. [Dataset Description](#7-dataset-description)
-8. [Project Workflow](#8-project-workflow)
-9. [SQL Analysis](#9-sql-analysis)
-10. [Python Analysis](#10-python-analysis)
-11. [Power BI Dashboard](#11-power-bi-dashboard)
-12. [Key Performance Indicators](#12-key-performance-indicators)
-13. [Key Business Insights](#13-key-business-insights)
-14. [Business Recommendations](#14-business-recommendations)
-15. [Project Folder Structure](#15-project-folder-structure)
+5. [Project Folder Structure](#5-project-folder-structure)
+6. [Key Business Questions](#6-key-business-questions)
+7. [Tools & Technologies](#7-tools--technologies)
+8. [Dataset Description](#8-dataset-description)
+9. [Project Workflow](#9-project-workflow)
+10. [SQL Analysis](#10-sql-analysis)
+11. [Python Analysis](#11-python-analysis)
+12. [Power BI Dashboard](#12-power-bi-dashboard)
+13. [Key Performance Indicators](#13-key-performance-indicators)
+14. [Key Business Insights](#14-key-business-insights)
+15. [Business Recommendations](#15-business-recommendations)
 16. [How to Run This Project](#16-how-to-run-this-project)
 17. [Limitations & Assumptions](#17-limitations--assumptions)
 18. [Future Improvements](#18-future-improvements)
+19. [Conclusion](#19-conclusion)
 
 ---
 
@@ -37,13 +43,7 @@ The analysis covers customer behaviour, subscription cancellations, retention pa
 
 The project follows a complete analytics workflow, beginning with database preparation and data cleaning, followed by exploratory data analysis, business analysis, KPI development and interactive dashboard creation.
 
-**Project Type:** End-to-End Data Analytics / Business Intelligence
-
-**Business Domain:** SaaS / Subscription-Based Business
-
 **Project Status:** Analysis completed; dashboard and documentation prepared for final review.
-
----
 
 ## 2. Business Background
 
@@ -63,8 +63,6 @@ As the business grows, understanding customer behaviour, subscription cancellati
 
 This project analyzes these business areas using historical simulated data.
 
----
-
 ## 3. Business Problem
 
 CloudFlow needs better visibility into its customer and business performance.
@@ -81,8 +79,6 @@ The business wants to understand:
 
 The objective is to identify patterns, understand business performance and provide actionable recommendations to improve customer retention and operational efficiency.
 
----
-
 ## 4. Project Objectives
 
 The main objectives of this project are:
@@ -98,9 +94,54 @@ The main objectives of this project are:
 9. Evaluate marketing campaign interactions and conversion activity.
 10. Build an interactive Power BI dashboard to communicate business insights.
 
----
+## 5. Project Folder Structure
 
-## 5. Key Business Questions
+The repository is organized into separate folders for SQL scripts, Python notebooks, Power BI reports, datasets, dashboard screenshots and project documentation.
+
+```text
+Data-Analytics-CloudFlow/
+│
+├── SQL/
+│   ├── 01_Database_Setup.sql
+│   ├── 02_Data_Validation.sql
+│   ├── 03_Primary_Foreign_Keys.sql
+│   ├── 04_Data_Cleaning.sql
+│   └── 05_Exploratory_Data_Analysis.sql
+│
+├── Python/
+│   ├── 01_Customers_EDA.ipynb
+│   ├── 02_Subscriptions_EDA.ipynb
+│   ├── 03_Payments_EDA.ipynb
+│   ├── 04_Support_Tickets_EDA.ipynb
+│   ├── 05_Marketing_Campaigns_EDA.ipynb
+│   ├── 06_Subscription_Events_EDA.ipynb
+│   ├── 07_Campaign_Interactions_EDA.ipynb
+│   ├── 08_Product_Usage_EDA.ipynb
+│   ├── 09_Churn_Retention_Analysis.ipynb
+│   ├── 10_Revenue_Analysis.ipynb
+│   └── 11_Customer_Segmentation.ipynb
+│
+├── PowerBI/
+│   └── CloudFlow_SaaS_Churn_Analysis.pbix
+│
+├── Dataset/
+│
+├── Images/
+│   ├── Executive_Overview.png
+│   ├── Churn_Retention.png
+│   ├── Revenue_Payments.png
+│   └── Customer_Support.png
+│
+├── Documentation/
+│   └── CloudFlow_Updated_Business_Requirements_Document_v2.0.pdf
+│
+├── README.md
+└── .gitignore
+```
+
+*The structure represents the intended repository organization. Include only files and folders that are actually present and safe to publish.*
+
+## 6. Key Business Questions
 
 The analysis aims to answer the following business questions.
 
@@ -135,9 +176,7 @@ The analysis aims to answer the following business questions.
 - What is the overall interaction-level conversion rate?
 - How do campaign channels compare?
 
----
-
-## 6. Tools & Technologies
+## 7. Tools & Technologies
 
 | Tool | Purpose |
 |---|---|
@@ -153,9 +192,7 @@ The analysis aims to answer the following business questions.
 | DAX | KPI and business measure calculations |
 | Git & GitHub | Version control and project documentation |
 
----
-
-## 7. Dataset Description
+## 8. Dataset Description
 
 The project uses eight interconnected synthetic datasets representing different areas of CloudFlow's business operations.
 
@@ -172,20 +209,20 @@ The project uses eight interconnected synthetic datasets representing different 
 
 ### Dataset Overview
 
-- Customers: 10,000
-- Subscriptions: 10,195
-- Payments: 95,409
-- Support Tickets: 13,980
-- Marketing Campaigns: 12
-- Campaign Interactions: 10,128
-- Product Usage: 128,374
-- Subscription Events: 6,263
+| Dataset | Records |
+|---|---:|
+| Customers | 10,000 |
+| Subscriptions | 10,195 |
+| Payments | 95,409 |
+| Support Tickets | 13,980 |
+| Marketing Campaigns | 12 |
+| Campaign Interactions | 10,128 |
+| Product Usage | 128,374 |
+| Subscription Events | 6,263 |
 
 **Note:** These figures represent the project dataset and its current analysis scope.
 
----
-
-## 8. Project Workflow
+## 9. Project Workflow
 
 The project follows a structured end-to-end analytics process.
 
@@ -199,15 +236,11 @@ The project follows a structured end-to-end analytics process.
 8. **Power BI Development:** Built data relationships, DAX measures and interactive dashboard pages.
 9. **Insights & Recommendations:** Interpreted the results and identified potential business improvements.
 
----
-
-## 9. SQL Analysis
+## 10. SQL Analysis
 
 SQL Server was used for database preparation, data validation, data cleaning, relationship management and exploratory analysis.
 
 ### SQL Implementation
-
-The SQL workflow includes:
 
 - Database and table setup.
 - Primary key identification.
@@ -222,24 +255,17 @@ The SQL workflow includes:
 
 | Script | Description |
 |---|---|
-| 01_Database_Setup.sql | Database setup and table preparation |
-| 02_Data_Validation.sql | Data quality and validation checks |
-| 03_Primary_Foreign_Keys.sql | Primary and foreign key implementation |
-| 04_Data_Cleaning.sql | Data cleaning operations |
-| 05_Exploratory_Data_Analysis.sql | Exploratory and business analysis queries |
+| `01_Database_Setup.sql` | Database setup and table preparation |
+| `02_Data_Validation.sql` | Data quality and validation checks |
+| `03_Primary_Foreign_Keys.sql` | Primary and foreign key implementation |
+| `04_Data_Cleaning.sql` | Data cleaning operations |
+| `05_Exploratory_Data_Analysis.sql` | Exploratory and business analysis queries |
 
----
-
-## 10. Python Analysis
+## 11. Python Analysis
 
 Python was used to perform detailed exploratory data analysis and investigate business patterns.
 
-Libraries used:
-
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
+**Libraries used:** Pandas, NumPy, Matplotlib and Seaborn.
 
 ### A. Exploratory Data Analysis
 
@@ -298,20 +324,17 @@ Three dedicated notebooks were developed.
 - High-value, medium-value and low-value customer identification.
 - Segment-level business insights.
 
----
-
-## 11. Power BI Dashboard
+## 12. Power BI Dashboard
 
 An interactive four-page Power BI dashboard was developed to present the project's findings.
 
-The report uses a consistent dark navy and charcoal theme, a left-side navigation panel, purple and blue KPI cards, and compact visual panels.
+The report uses a consistent dark navy and charcoal theme, a left-side navigation panel, purple and blue KPI cards, compact visual panels and interactive navigation.
 
 ### Page 1 – Executive Overview
 
 Provides a high-level summary of CloudFlow's business performance.
 
-Key information includes:
-
+**Key visuals:**
 - Total customers.
 - Total revenue.
 - Churn rate.
@@ -322,12 +345,13 @@ Key information includes:
 - Revenue by subscription plan.
 - Revenue by customer segment.
 
+![Executive Overview Dashboard](Images/Executive_Overview.png)
+
 ### Page 2 – Churn & Retention
 
 Focuses on customer retention and subscription cancellation patterns.
 
-Key visuals include:
-
+**Key visuals:**
 - Total subscriptions.
 - Cancelled subscriptions.
 - Churn and retention rates.
@@ -338,12 +362,13 @@ Key visuals include:
 - Churn rate by customer segment.
 - Churn rate by plan and billing cycle.
 
+![Churn and Retention Dashboard](Images/Churn_Retention.png)
+
 ### Page 3 – Revenue & Payments
 
 Analyzes revenue generation and payment performance.
 
-Key visuals include:
-
+**Key visuals:**
 - Total revenue.
 - Average revenue per payment.
 - Total refund amount.
@@ -355,12 +380,13 @@ Key visuals include:
 - Revenue contribution by subscription plan.
 - Revenue by customer segment.
 
+![Revenue and Payments Dashboard](Images/Revenue_Payments.png)
+
 ### Page 4 – Customer & Support Insights
 
 Focuses on customer composition, satisfaction and support operations.
 
-Key visuals include:
-
+**Key visuals:**
 - Total customers.
 - Total support tickets.
 - Resolved tickets.
@@ -371,9 +397,9 @@ Key visuals include:
 - Ticket resolution performance.
 - Support workload and customer engagement analysis.
 
----
+![Customer and Support Insights Dashboard](Images/Customer_Support.png)
 
-## 12. Key Performance Indicators
+## 13. Key Performance Indicators
 
 The following KPIs were calculated in the project.
 
@@ -398,9 +424,7 @@ The following KPIs were calculated in the project.
 
 **Calculation note:** The dashboard churn rate is calculated as cancelled subscriptions divided by total subscription records. The project retention measure treats active and paused subscriptions as retained. These are snapshot indicators, not formal period-based cohort churn and retention rates.
 
----
-
-## 13. Key Business Insights
+## 14. Key Business Insights
 
 ### A. Churn & Retention Insights
 
@@ -459,9 +483,7 @@ This indicates an association between higher product engagement and active subsc
 - 358 conversions were recorded.
 - The interaction-level conversion rate is 3.53%.
 
----
-
-## 14. Business Recommendations
+## 15. Business Recommendations
 
 Based on the observed patterns in the project dataset, the following recommendations are proposed.
 
@@ -474,53 +496,6 @@ Based on the observed patterns in the project dataset, the following recommendat
 7. **Improve Campaign Tracking:** Validate campaign event sequences and strengthen conversion attribution.
 
 These recommendations are based on synthetic data and should be validated with real business information before implementation.
-
----
-
-## 15. Project Folder Structure
-
-The repository is organized to make the project easy to navigate.
-
-```text
-Data-Analytics-CloudFlow/
-│
-├── SQL/
-│   ├── 01_Database_Setup.sql
-│   ├── 02_Data_Validation.sql
-│   ├── 03_Primary_Foreign_Keys.sql
-│   ├── 04_Data_Cleaning.sql
-│   └── 05_Exploratory_Data_Analysis.sql
-│
-├── Python/
-│   ├── 01_Customers_EDA.ipynb
-│   ├── 02_Subscriptions_EDA.ipynb
-│   ├── 03_Payments_EDA.ipynb
-│   ├── 04_Support_Tickets_EDA.ipynb
-│   ├── 05_Marketing_Campaigns_EDA.ipynb
-│   ├── 06_Subscription_Events_EDA.ipynb
-│   ├── 07_Campaign_Interactions_EDA.ipynb
-│   ├── 08_Product_Usage_EDA.ipynb
-│   ├── 09_Churn_Retention_Analysis.ipynb
-│   ├── 10_Revenue_Analysis.ipynb
-│   └── 11_Customer_Segmentation.ipynb
-│
-├── PowerBI/
-│   └── CloudFlow_SaaS_Churn_Analysis.pbix
-│
-├── Dataset/
-│
-├── Images/
-│
-├── Documentation/
-│   └── CloudFlow_Updated_Business_Requirements_Document_v2.0.pdf
-│
-├── README.md
-└── .gitignore
-```
-
-*The structure represents the intended repository organization. Include only files that are actually present and safe to publish.*
-
----
 
 ## 16. How to Run This Project
 
@@ -559,8 +534,6 @@ pip install pandas numpy matplotlib seaborn jupyter
 - Configure the SQL Server connection if you want to refresh the source data.
 - Explore the four dashboard pages and interact with the report.
 
----
-
 ## 17. Limitations & Assumptions
 
 - CloudFlow is a fictional business, and the datasets are synthetic/simulated.
@@ -573,8 +546,6 @@ pip install pandas numpy matplotlib seaborn jupyter
 - Satisfaction averages differ between Python and Power BI and require reconciliation.
 - Observed relationships between product engagement and churn do not establish causation.
 - Campaign event-sequence anomalies were identified during data validation.
-
----
 
 ## 18. Future Improvements
 
@@ -589,9 +560,7 @@ Potential improvements for future versions include:
 - Perform deeper customer support sentiment and issue analysis.
 - Add customer-level drill-through and at-risk customer views.
 
----
-
-## Conclusion
+## 19. Conclusion
 
 The CloudFlow project demonstrates an end-to-end data analytics workflow, combining SQL database management, Python exploratory analysis, business KPI development and Power BI dashboard reporting.
 
@@ -604,4 +573,4 @@ The project demonstrates practical skills in data cleaning, data analysis, SQL q
 **Project:** Data Analytics – CloudFlow SaaS Customer Retention & Churn Analysis  
 **Domain:** SaaS / Business Analytics  
 **Tools:** SQL Server | Python | Power BI | DAX  
-**Dataset:** Synthetic / Simulated  
+**Dataset:** Synthetic / Simulated
